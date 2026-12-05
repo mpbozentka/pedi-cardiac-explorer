@@ -1,0 +1,422 @@
+[
+  {
+    "rank": 1,
+    "hospitalSystem": "MUSC Health (MUSC Shawn Jenkins Children's Hospital)",
+    "city": "Charleston",
+    "state": "SC",
+    "regionCategory": "Coastal Beach PCICU",
+    "cardiacProgram": {
+      "unitSummary": "Dedicated 14-bed Pediatric CICU (expandable to 18) • U.S. News #6 Pedi Cardiology & Heart Surgery (#1–#2 nationally in clinical outcomes) • SC's only pediatric heart transplant & cardiac ECMO/VAD center.",
+      "badgeLabel": "14-Bed CICU • #6 U.S. News",
+      "tier": 3,
+      "isTop50Heart": true,
+      "hasHeartTransplant": true,
+      "directNewGradPcicu": true,
+      "adnAccepted": true,
+      "lpnEntryLabel": "Clinic LPN Entry",
+      "transferPathway": "Start in MUSC Physicians/ambulatory clinics as an LPN, bridge to ADN at Trident Tech, then enter MUSC's 12-month New-Grad RN Residency (ADN accepted with 4 years to finish BSN) and target the Shawn Jenkins CICU."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Employee Tuition Assistance for MUHA/MUSC team members + up to $25,000 RN Student Loan Repayment + SC state retirement & 6 weeks paid parental leave.",
+      "waitingPeriod": "6 months–1 year (verify current MUHA/MUSCP HR cap & tenure window).",
+      "workCommitment": "Typically 6–12 months post-funding; RN residency requires enrolling in BSN within 2 years and finishing within 4 years.",
+      "closestBridgeProgram": "Trident Technical College (North Charleston, SC) — ACEN-accredited LPN-to-ADN bridge (97.1% NCLEX pass rate, ~15–20 min from MUSC)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$24–$28/hr",
+      "startingLpnMonthlyGross": "$3,744–$4,368/mo (36 hr/wk)",
+      "newGradRnHourly": "$31–$34/hr",
+      "newGradRnMonthlyGross": "$4,836–$5,304/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,950 (1BR) / $2,500 (2BR)",
+      "affordabilityTake": "Charleston rent is steep relative to MUSC base pay—splitting rent 50/50 in West Ashley or Mt. Pleasant makes this elite coastal cardiac resume very doable."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Magnet designated (4.2/5 culture on Indeed). Brand-new children's hospital, elite #1–#2 national cardiac outcomes, and strong interdisciplinary learning.",
+      "watchOuts": "Base RN pay trails local competitors, and downtown peninsula parking involves off-site shuttles plus bridge traffic."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Sullivan's Island / Folly Beach",
+      "beachDriveMinutes": 18,
+      "twentiesCoupleVibe": "Peak coastal-fitness energy—Ravenel Bridge runs, Shem Creek paddleboarding, boutique reformer pilates, rooftop coffee/food scene, and endless beach weekends.",
+      "localBankingNote": "Active regional commercial & wealth banking hub (SouthState Bank, First Citizens, Truist, Wells Fargo, Bank of America)."
+    }
+  },
+  {
+    "rank": 2,
+    "hospitalSystem": "Johns Hopkins All Children's Hospital (Heart Institute)",
+    "city": "St. Petersburg",
+    "state": "FL",
+    "regionCategory": "Coastal Beach PCICU",
+    "cardiacProgram": {
+      "unitSummary": "Dedicated 22-bed Pediatric CVICU • U.S. News #45 Pedi Cardiology & Heart Surgery (Tied #1 overall children's hospital in FL) • 190+ pediatric heart transplants, ELSO ECMO Center of Excellence, & FL's first pediatric VAD center.",
+      "badgeLabel": "22-Bed CVICU • #45 U.S. News",
+      "tier": 3,
+      "isTop50Heart": true,
+      "hasHeartTransplant": true,
+      "directNewGradPcicu": true,
+      "adnAccepted": true,
+      "lpnEntryLabel": "Clinic LPN Entry",
+      "transferPathway": "Hires outpatient LPNs directly at JHACH clinics, then funnels new-grad RNs straight into the 22-bed Pediatric CVICU Residency (Mar/Jul/Nov cohorts). Coastal hack: Orlando Health Bayfront across the street offers Day-1 free SPC bridge tuition before applying to JHACH!"
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Up to $5,250/year employee tuition assistance + RN Loan Repayment + free employee parking.",
+      "waitingPeriod": "6–12 months (verify exact JHACH tenure cutoff with HR).",
+      "workCommitment": "24-month full-time CVICU residency commitment; ADN hires must enroll in BSN within 12 months and finish within 36 months.",
+      "closestBridgeProgram": "St. Petersburg College (SPC) — ACEN-accredited 3-term LPN-to-ADN bridge with an evening + weekend clinical track (~15–20 min drive)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,524/mo (36 hr/wk)",
+      "newGradRnHourly": "$32–$35/hr",
+      "newGradRnMonthlyGross": "$4,992–$5,460/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,800 (1BR) / $2,400 (2BR)",
+      "affordabilityTake": "0% FL state income tax helps offset popular St. Pete rent—splitting rent 50/50 leaves a healthy monthly cushion right next to the bay."
+    },
+    "realNurseCulture": {
+      "overallVibe": "2x Magnet designated with Johns Hopkins resume prestige, modern CVICU equipment, true transplant/VAD/ECMO acuity, and direct new-grad CVICU seats.",
+      "watchOuts": "Split nurse reviews (3.0/5 standalone Indeed) flag pay lagging behind St. Pete rent, rotating day/night CVICU schedules, occasional ICU floating, and strict 36-mo BSN/24-mo residency terms."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "St. Pete Beach / Pass-a-Grille",
+      "beachDriveMinutes": 18,
+      "twentiesCoupleVibe": "Arguably the #1 coastal 20s lifestyle—walkable Central Ave & Bayshore waterfront, Vinoy Park run clubs, endless iced matcha & lagree/pilates studios, and Gulf sunsets.",
+      "localBankingNote": "Raymond James Financial global HQ is right in St. Pete, plus major Tampa hubs (Citi, JPMorgan, Wells Fargo, BofA, DTCC) 25–35 min across the bay."
+    }
+  },
+  {
+    "rank": 3,
+    "hospitalSystem": "Joe DiMaggio Children's Hospital (Memorial Healthcare System)",
+    "city": "Hollywood / Ft. Lauderdale",
+    "state": "FL",
+    "regionCategory": "Coastal Beach PCICU",
+    "cardiacProgram": {
+      "unitSummary": "Dedicated 12-bed Pediatric CICU/CVICU (6th-floor cardiac expansion underway) • Won the AACN Beacon Award for Excellence in Feb 2026 • 1 of Florida's 4 pediatric heart transplant centers & ELSO Gold ECMO center.",
+      "badgeLabel": "12-Bed CVICU • 2026 Beacon",
+      "tier": 3,
+      "isTop50Heart": false,
+      "hasHeartTransplant": true,
+      "directNewGradPcicu": false,
+      "adnAccepted": true,
+      "lpnEntryLabel": "System LPN Entry",
+      "transferPathway": "Parent Memorial Healthcare System hires LPNs across outpatient clinics, primary care, and adult/rehab settings, then feeds bridging ADN/BSN grads into the 12-month Memorial Nurse Residency & Pediatric RN Fellowship."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Up to $5,000/yr Education Assistance (FT/PT ≥20 hrs/wk) + Memorial Nursing Scholarship (covers tuition, fees & books) + PSLF-eligible public system.",
+      "waitingPeriod": "30 days benefits enrollment (confirm exact tuition eligibility start with Memorial HR).",
+      "workCommitment": "Memorial Nursing Scholarship carries a post-grad work commitment at Memorial; standard tuition assistance is flexible.",
+      "closestBridgeProgram": "Broward College — ACEN-accredited LPN-to-RN Transition ASN (up to 10 articulated credits, ~10–20 min from hospital)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,524/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$36/hr",
+      "newGradRnMonthlyGross": "$5,148–$5,616/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,800 (1BR) / $2,475 (2BR)",
+      "affordabilityTake": "0% FL state tax + noticeably cheaper rent than Miami while keeping South Florida RN wages and 10-minute beach access."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Highest bedside RN ratings in Florida (4.0 Work-Life, 3.8 Culture on Indeed). Magnet designated (Feb 2024), Feb 2026 CVICU Beacon Award, supportive managers, and strong raises.",
+      "watchOuts": "South Florida traffic and housing costs, direct new-grad CVICU seats are competitive (may start in peds/step-down first), and monitor the Florida Blue payer dispute."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Hollywood Beach Broadwalk",
+      "beachDriveMinutes": 12,
+      "twentiesCoupleVibe": "High-energy South FL wellness vibe—sunrise runs/cycling on the Hollywood Broadwalk, Flagler Village pilates & coffee clubs, Las Olas dining, and paddleboarding.",
+      "localBankingNote": "Strong private wealth & commercial banking along Las Olas / Ft. Lauderdale (BankUnited, BofA, JPMorgan, Wells Fargo, Truist) plus Brightline access to Miami Brickell."
+    }
+  },
+  {
+    "rank": 4,
+    "hospitalSystem": "Wolfson Children's Hospital (Baptist Health — Terry Heart Institute)",
+    "city": "Jacksonville",
+    "state": "FL",
+    "regionCategory": "Coastal Beach PCICU",
+    "cardiacProgram": {
+      "unitSummary": "Dedicated 12-bed Pediatric CVICU inside the 2022 Borowy Critical Care Tower • Congenital heart surgery, ECMO/VAD, adult congenital heart & 9 Terry Heart clinics (partners w/ Nemours & UPMC; no heart transplant).",
+      "badgeLabel": "12-Bed CVICU • Borowy Tower",
+      "tier": 2,
+      "isTop50Heart": false,
+      "hasHeartTransplant": false,
+      "directNewGradPcicu": false,
+      "adnAccepted": true,
+      "lpnEntryLabel": "Inpatient LPN",
+      "transferPathway": "Parent Baptist Health runs structured inpatient Med-Surg LPN Cohorts (rare for a Magnet system!). Bridge to ADN (5-year BSN window!), enter Baptist's PTAP Nurse Residency, and transfer internally to Wolfson CVICU."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Baptist Health LEAP tuition & certification support (exact annual cap unpublished—verify with HR; distinct from Baptist South Florida).",
+      "waitingPeriod": "6 months benefits-eligible service.",
+      "workCommitment": "1-year work commitment after receiving LEAP tuition funds; generous 5-year window for ADN nurses to finish BSN.",
+      "closestBridgeProgram": "Florida State College at Jacksonville (FSCJ) — ACEN-accredited LPN-to-ADN Bridge (~15–20 min; daytime track, requires 6 mo LPN experience) or Chamberlain LPN-to-BSN."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$24–$28/hr",
+      "startingLpnMonthlyGross": "$3,744–$4,368/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$36/hr",
+      "newGradRnMonthlyGross": "$5,148–$5,616/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,450 (1BR) / $1,950 (2BR)",
+      "affordabilityTake": "Best coastal financial math on the list—0% FL state income tax, solid ~$34/hr base (+$5.50 nights), and affordable San Marco/Riverside rent."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Magnet since 2010 & Leapfrog Top Children's Hospital (3.9/5 RN rating on Indeed). Nurses praise the warm kindness culture and modern 2022 Borowy Tower.",
+      "watchOuts": "Direct new-grad seats in the 12-bed CVICU are tight (most residents start in adult/peds floors first), no pediatric heart transplant program, and strict LEAP reimbursement paperwork."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Jacksonville / Neptune Beach",
+      "beachDriveMinutes": 22,
+      "twentiesCoupleVibe": "Laid-back, sunny coastal-active metro—San Marco riverwalk runs, indie coffee shops, Neptune Beach surf/volleyball, and boutique pilates without South FL prices.",
+      "localBankingNote": "Major FL finance hub (53k+ finance pros): global HQ of FIS & Fidelity National Financial, plus huge campuses for Deutsche Bank, BofA, Citi, JPMorgan, and Wells Fargo."
+    }
+  },
+  {
+    "rank": 5,
+    "hospitalSystem": "Duke Children's Hospital (Duke Pediatric Heart Center)",
+    "city": "Durham",
+    "state": "NC",
+    "regionCategory": "Carolinas Elite PCICU",
+    "cardiacProgram": {
+      "unitSummary": "Dedicated 20-bed PCICU + 15-bed Pediatric Cardiac Stepdown • U.S. News #3 Nationally in Pedi Cardiology & Heart Surgery (2025–26 & 2026–27) • >450 heart surgeries/yr, partial heart & DCD transplants, ECMO & VADs.",
+      "badgeLabel": "20-Bed PCICU • #3 U.S. News",
+      "tier": 3,
+      "isTop50Heart": true,
+      "hasHeartTransplant": true,
+      "directNewGradPcicu": true,
+      "adnAccepted": true,
+      "lpnEntryLabel": "Peds Cardio LPN",
+      "transferPathway": "Strongest verified direct cardiac LPN pathway: Duke actively hires 'LPN - Pediatrics Cardiology' in Durham clinics, funds your RN bridge, and recruits ADN/BSN new grads directly into the #3-ranked PCICU & Cardiac Stepdown."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "$5,250/yr Employee Tuition Assistance OR FULL tuition reimbursement (up to 4 semesters, ~$11k/sem) at Watts College of Nursing + up to $25,000 RN Loan Forgiveness + Duke pension!",
+      "waitingPeriod": "6 months continuous full-time service.",
+      "workCommitment": "1 year FT service per reimbursed semester at Watts College of Nursing; standard $5,250/yr cap has light retention terms.",
+      "closestBridgeProgram": "Durham Technical Community College (~10–15 min from Duke; 3-semester LPN-to-ADN, requires 1 yr LPN experience) or Watts College of Nursing."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$27–$31/hr",
+      "startingLpnMonthlyGross": "$4,212–$4,836/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$35.50/hr",
+      "newGradRnMonthlyGross": "$5,148–$5,538/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,300 (1BR) / $1,750 (2BR)",
+      "affordabilityTake": "Phenomenal pay-to-rent ratio—lowest rent on the list paired with #3 national cardiac prestige and a Duke-funded pension."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Magnet powerhouse with unmatched clinical learning, active direct new-grad PCICU/Stepdown hiring, certification bonuses ($1,000 initial), and strong clinical ladder.",
+      "watchOuts": "Inland (~2 hrs 15 min to Wrightsville Beach). Local nurses note Duke PCICU can feel intense/cliquey, with tight staffing, rotating shifts, and overtime pressure."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Falls / Jordan Lake (20m) • Wrightsville (2.25h)",
+      "beachDriveMinutes": 135,
+      "twentiesCoupleVibe": "Smart, green, outdoorsy 20s Triangle energy—American Tobacco Trail & Duke Forest runs, Ninth Street coffee patios, boutique pilates, and easy NC beach weekends.",
+      "localBankingNote": "Strong HQ & FinTech/Wealth hub: First Citizens Bank global HQ (Raleigh) plus huge Fidelity Investments & Deutsche Bank RTP campuses."
+    }
+  },
+  {
+    "rank": 6,
+    "hospitalSystem": "Atrium Health Levine Children's Hospital (Sanger Heart Institute)",
+    "city": "Charlotte",
+    "state": "NC",
+    "regionCategory": "Carolinas Elite PCICU",
+    "cardiacProgram": {
+      "unitSummary": "Dedicated 20-bed Pediatric CVICU + 24-bed 8P Cardiac Progressive Stepdown • U.S. News #22 Pedi Cardiology (was #8 in 2025–26) • Charlotte's only pediatric heart surgery, transplant, VAD & ECMO center.",
+      "badgeLabel": "20-Bed CVICU • #22 U.S. News",
+      "tier": 3,
+      "isTop50Heart": true,
+      "hasHeartTransplant": true,
+      "directNewGradPcicu": true,
+      "adnAccepted": true,
+      "lpnEntryLabel": "Clinic LPN Entry",
+      "transferPathway": "Work in Atrium Health ambulatory clinics using upfront Direct-Pay tuition at CPCC (5–10 min away!), then match into Levine Children's ANCC-accredited New Grad RN Residency (1:1–1:2 CVICU ratios; 3:1 Stepdown)."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Best upfront structure in the Carolinas: $5,250/yr FT ($2,625 PT) UPFRONT Direct Pay via InStride + $7,500/yr for RN-to-BSN + 25% discount at Carolinas College + $5,250/yr cert pay.",
+      "waitingPeriod": "Active FT/PT teammates eligible via InStride (verify exact first-day cutoff; PRN excluded).",
+      "workCommitment": "Upfront Direct Pay eliminates out-of-pocket cash gaps with minimal lock-in compared to traditional scholarships.",
+      "closestBridgeProgram": "Central Piedmont Community College (CPCC) — accelerated 3-semester (1-year) hybrid LPN-to-ADN bridge just 5–10 min from Levine Children's!"
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$27–$31/hr",
+      "startingLpnMonthlyGross": "$4,212–$4,836/mo (36 hr/wk)",
+      "newGradRnHourly": "$34–$38/hr",
+      "newGradRnMonthlyGross": "$5,304–$5,928/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,550 (1BR) / $2,250 (2BR)",
+      "affordabilityTake": "Highest new-grad RN pay in the Carolinas paired with reasonable Dilworth/South End split rent—great cash flow plus upfront tuition."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Magnet re-designated with the most balanced Indeed RN ratings in the Carolinas (4.0 Advancement, 3.9 Work-Life, 3.8 Culture). Explicit 1:1–1:2 CVICU ratios.",
+      "watchOuts": "Inland (~3 hrs to ocean; 25 min to Lake Norman). Some nurses note a more corporate feel after the Advocate Health merger, and Dilworth studios get pricey solo."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Lake Norman (25m) • Wrightsville (3h)",
+      "beachDriveMinutes": 180,
+      "twentiesCoupleVibe": "Elite 20s fitness & social scene—South End Rail Trail run clubs, Solidcore/reformer pilates, aesthetic coffee shops, Whitewater Center, and Lake Norman boat days.",
+      "localBankingNote": "#1 Banking Hub in the Southeast (#2 in the U.S.): global HQs of Bank of America & Truist, East Coast HQ of Wells Fargo, plus Ally, Barings & LendingTree."
+    }
+  },
+  {
+    "rank": 7,
+    "hospitalSystem": "Children's Healthcare of Atlanta (CHOA — Arthur M. Blank Hospital)",
+    "city": "Atlanta",
+    "state": "GA",
+    "regionCategory": "Southeast Powerhouse",
+    "cardiacProgram": {
+      "unitSummary": "Massive 36-bed dedicated CICU + 40+ Cardiac Acute Care (CACU) beds in brand-new 2024 hospital • U.S. News #7 Nationally (2026–27) • Top-2 U.S. surgery volume (~850/yr), transplants & ELSO Platinum ECMO.",
+      "badgeLabel": "36-Bed CICU • #7 U.S. News",
+      "tier": 3,
+      "isTop50Heart": true,
+      "hasHeartTransplant": true,
+      "directNewGradPcicu": true,
+      "adnAccepted": true,
+      "lpnEntryLabel": "Clinic / UC LPN",
+      "transferPathway": "Hires LPNs into outpatient pediatric clinics, Float Pool & urgent care. Complete a bridge at GSU Perimeter (~15–20 min) + CHOA Nurse Externship, then enter the 12-month Residency directly into CICU or CACU (ADN accepted w/ 2.5-yr BSN)."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Children's Education Assistance Program open to FT & PT employees after 6 months (exact annual cap is internal HR policy—typically $3,000–$5,250/yr).",
+      "waitingPeriod": "6 months of regular FT or PT service.",
+      "workCommitment": "Verify exact post-reimbursement clawback with HR (typically 12 months); ADN new grads must complete BSN within 2.5 years.",
+      "closestBridgeProgram": "Georgia State University — Perimeter College (Clarkston, ~15–20 min; 28-credit LPN-to-ASN or LPN-to-BSN) & Atlanta Technical College."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$28–$32/hr",
+      "startingLpnMonthlyGross": "$4,368–$4,992/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$37/hr",
+      "newGradRnMonthlyGross": "$5,148–$5,772/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,600 (1BR) / $2,400 (2BR)",
+      "affordabilityTake": "Solid LPN wages and up to ~$37/hr ICU new-grad offers make Brookhaven or BeltLine living very comfortable when splitting rent 50/50."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Magnet designated (4.0 Work-Life, 3.9 Culture on Indeed). Joyful mission-driven culture, brand-new 2024 Arthur M. Blank facility, and 95% Norwood survival.",
+      "watchOuts": "Inland (~3.5 hrs to Savannah/Tybee) with heavy Atlanta traffic. Base pay trails adult Emory/Grady peers, and some new grads note fast-paced ~11-week ICU orientations."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Chattahoochee Trails (15m) • Tybee (3.5h)",
+      "beachDriveMinutes": 210,
+      "twentiesCoupleVibe": "Huge 20s fitness & wellness capital—Atlanta BeltLine run clubs, Piedmont Park, endless Solidcore/Barry's/pilates, specialty coffee, and top-tier Brookhaven/Midtown dining.",
+      "localBankingNote": "Top-tier corporate & FinTech hub: Truist hub, Invesco & ICE HQs, Federal Reserve Bank of Atlanta, Transaction Alley FinTechs, plus Goldman/JPMorgan/BofA."
+    }
+  },
+  {
+    "rank": 8,
+    "hospitalSystem": "Orlando Health Arnold Palmer Hospital for Children (Heart Center)",
+    "city": "Orlando",
+    "state": "FL",
+    "regionCategory": "Central FL PCICU",
+    "cardiacProgram": {
+      "unitSummary": "Dedicated 20-bed PCICU (97.7% STS surgical survival, highest in Central FL) • Complex congenital heart surgery, Fetal Cardiac Program & ELSO Gold ECMO (no pediatric heart transplant).",
+      "badgeLabel": "20-Bed PCICU • Free Day-1 Tuition",
+      "tier": 2,
+      "isTop50Heart": false,
+      "hasHeartTransplant": false,
+      "directNewGradPcicu": true,
+      "adnAccepted": true,
+      "lpnEntryLabel": "Clinic / Sys LPN",
+      "transferPathway": "Unmatched debt-free ladder: get hired as an Orlando Health LPN, use Day-1 100% FREE direct-paid tuition at Valencia College, and enter the contract-free, ADN-friendly PTAP RN Residency."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "BEST IN FLORIDA: 100% FREE direct-paid tuition & books with NO annual dollar cap starting Day 1 via Preferred Education Program (PEP) at Valencia/SPC + $1,200/yr loan repayment!",
+      "waitingPeriod": "Day 1 of employment for PEP direct-paid tuition & books!",
+      "workCommitment": "Contract-free RN Residency (no 2-year penalty lock-in!) and minimal friction compared to traditional hospital scholarships.",
+      "closestBridgeProgram": "Valencia College (PEP 100%-free partner, ~15–20 min; accelerated LPN-to-ASN with UCF concurrent BSN—confirm intake dates early)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,524/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$35/hr",
+      "newGradRnMonthlyGross": "$5,148–$5,460/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,400 (1BR) / $2,000 (2BR)",
+      "affordabilityTake": "0% FL state tax + affordable SoDo/Winter Park rent + $0 out-of-pocket nursing school makes this the ultimate wealth-building launchpad."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Magnet since 2013 with AACN Gold Beacon units (3.8 Work-Life, 3.8 Pay/Benefits on Indeed). Contract-free residency and strong pediatric teamwork.",
+      "watchOuts": "About 50–60 min inland from Atlantic beaches, heavy I-4 traffic, and no in-house pediatric heart transplant program."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Cocoa / New Smyrna Beach",
+      "beachDriveMinutes": 55,
+      "twentiesCoupleVibe": "Far better than the tourist stereotype—Winter Park, Lake Eola & Thornton Park offer leafy lakeside running loops, reformer pilates, indie brunch cafes, and warm sunshine.",
+      "localBankingNote": "Solid regional market anchored by BNY Mellon's major Lake Mary ops/risk hub (~25 min), FAIRWINDS HQ, and growing JPMorgan/BofA/Truist wealth teams."
+    }
+  },
+  {
+    "rank": 9,
+    "hospitalSystem": "Nicklaus Children's Hospital (Heart Institute)",
+    "city": "Miami",
+    "state": "FL",
+    "regionCategory": "Coastal Beach PCICU",
+    "cardiacProgram": {
+      "unitSummary": "34-bed freestanding acuity-adaptable CICU (LARGEST dedicated Pediatric Cardiac ICU in Florida!) • U.S. News #48 Pedi Cardiology (Tied #1 FL overall) • Percutaneous VA-ECMO, lymphatic interventions & ELSO Gold ECMO (no transplant).",
+      "badgeLabel": "34-Bed CICU • #48 U.S. News",
+      "tier": 2,
+      "isTop50Heart": true,
+      "hasHeartTransplant": false,
+      "directNewGradPcicu": true,
+      "adnAccepted": false,
+      "lpnEntryLabel": "Peds ER LPN",
+      "transferPathway": "Rare direct children's hospital LPN hiring in Nicklaus Emergency Services & clinics, feeding into the Horizon Nurse Residency (ICU/Float tracks)—BUT note BSN is strictly required unless enrolled in Nicklaus Nurse Scholars."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "HEADS UP: Standard Edcor tuition reimbursement hit its funding cap and paused new apps; instead target the Nicklaus Nurse Scholars Program (up to $10,000 paid directly to school).",
+      "waitingPeriod": "Varies by Nurse Scholars cohort (verify Edcor reopening before counting on standard reimbursement).",
+      "workCommitment": "2-year organization / 1-year unit commitment for Horizon Residency & Nurse Scholars; specialty certification within 2 years.",
+      "closestBridgeProgram": "Miami Dade College (~20–25 min; WATCH-OUT: FL BON placed MDC on 2026–27 probation—verify standing or consider Broward College / LPN-to-BSN instead)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$25–$29/hr",
+      "startingLpnMonthlyGross": "$3,900–$4,524/mo (36 hr/wk)",
+      "newGradRnHourly": "$33–$36/hr",
+      "newGradRnMonthlyGross": "$5,148–$5,616/mo (36 hr/wk)",
+      "avgRent1To2Br": "$2,200 (1BR) / $3,200 (2BR)",
+      "affordabilityTake": "Steepest rent-to-pay squeeze on the list even with 0% FL state tax—splitting rent 50/50 in Coral Gables or South Miami is essential."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Magnet freestanding children's hospital (3.8 Work-Life, 3.8 Pay on Indeed) with Florida's highest cardiac ICU bed count, cutting-edge cath/ECMO innovation, and warm peer camaraderie.",
+      "watchOuts": "Strict BSN requirement for external new grads, paused tuition reimbursement pool, high Miami traffic/COL, short-staffing reviews, and Spanish fluency is a huge advantage."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Key Biscayne / Miami Beach",
+      "beachDriveMinutes": 22,
+      "twentiesCoupleVibe": "World-class beach & fitness glam—Coconut Grove/Brickell run clubs, endless pilates & Barry's, turquoise Key Biscayne mornings, cafecito culture, and electric nightlife.",
+      "localBankingNote": "'Wall Street South' in Brickell: Citadel HQ, massive JPMorgan/BofA/Citi/Goldman/Morgan Stanley private wealth hubs, plus BankUnited."
+    }
+  },
+  {
+    "rank": 10,
+    "hospitalSystem": "CHKD — Children's Hospital of The King's Daughters",
+    "city": "Norfolk / Virginia Beach",
+    "state": "VA",
+    "regionCategory": "Coastal Mid-Atlantic",
+    "cardiacProgram": {
+      "unitSummary": "Combined Pediatric ICU (~1,500 admits/yr) caring for post-op congenital heart & Gold ELSO ECMO patients via the Virginia Congenital Cardiac Collaborative with UVA (most complex surgeries & heart transplants go to UVA).",
+      "badgeLabel": "Cardiac PICU • ELSO Gold",
+      "tier": 1,
+      "isTop50Heart": false,
+      "hasHeartTransplant": false,
+      "directNewGradPcicu": true,
+      "adnAccepted": true,
+      "lpnEntryLabel": "Clinic / UC LPN",
+      "transferPathway": "Actively hires Office & Urgent Care LPNs (ensure role is under CHKD Health System—not CMG primary care—for tuition benefits!), bridge at TCC (~10–15 min), and enter CHKD's New-Grad RN Residency."
+    },
+    "tuitionAndBridgeSupport": {
+      "tuitionAssistance": "Up to $5,250/yr FT ($2,625 PT) tuition reimbursement (excludes CMG primary care) + up to $400/mo ($10,000 lifetime) direct student loan repayment.",
+      "waitingPeriod": "6 months of active CHKD Health System employment.",
+      "workCommitment": "Standard 1-year post-reimbursement retention; verify current BSN timeline for PICU new grads with CHKD Talent Acquisition.",
+      "closestBridgeProgram": "Tidewater Community College (TCC) Beazley School of Nursing (~10–15 min; ACEN-accredited LPN-to-RN transition, spring & fall starts)."
+    },
+    "payVsRentMath": {
+      "startingLpnHourly": "$26–$30/hr",
+      "startingLpnMonthlyGross": "$4,056–$4,680/mo (36 hr/wk)",
+      "newGradRnHourly": "$32–$36/hr",
+      "newGradRnMonthlyGross": "$4,992–$5,616/mo (36 hr/wk)",
+      "avgRent1To2Br": "$1,400 (1BR) / $1,900 (2BR)",
+      "affordabilityTake": "Super underrated coastal value—Ghent & Virginia Beach rent stays well below Charleston/St. Pete while RN pay holds steady."
+    },
+    "realNurseCulture": {
+      "overallVibe": "Virginia's only freestanding children's hospital with passionate pediatric coworkers, strong $10k loan repayment, and walkable historic Ghent right outside the doors.",
+      "watchOuts": "No dedicated standalone PCICU or in-house heart transplants (highest-complexity cases go to UVA), recent short-staffing reviews (3.4–3.7 Indeed), and bridge-tunnel commute traffic."
+    },
+    "coastalLifestyle": {
+      "nearestBeach": "Ocean View / Virginia Beach",
+      "beachDriveMinutes": 20,
+      "twentiesCoupleVibe": "Underrated coastal-active value—walkable leafy Ghent coffee & yoga spots right next to CHKD, Elizabeth River Trail runs, and Virginia Beach oceanfront surfing/boardwalk.",
+      "localBankingNote": "Anchored by TowneBank HQ alongside regional commercial/wealth offices for Wells Fargo, BofA, Truist, PNC, and Navy Federal/defense finance."
+    }
+  }
+]
